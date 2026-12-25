@@ -1,5 +1,12 @@
 # Saltima releases
 
+![macOS 27+](https://img.shields.io/badge/macOS-27%2B-1c1c1e?style=flat-square&logo=apple&logoColor=white)
+![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-1c1c1e?style=flat-square&logo=apple&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-app-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-core-000000?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-UI-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Latest release](https://img.shields.io/github/v/release/rt465537-cmd/Saltima-Releases?style=flat-square&label=latest)
+
 This public repository hosts Saltima app releases only. It contains no source code and no secrets.
 
 ## Download and install (manual)
